@@ -13,7 +13,7 @@
 // @require      https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.min.js
 // @require      https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js
 // @require      https://cdn.jsdelivr.net/npm/dayjs@1.11.13/plugin/utc.js
-// @author       Azuki
+// @author       livingfree2023
 // @license      MIT
 // @match        https://twitter.com/*
 // @match        https://x.com/*
@@ -28,7 +28,7 @@
 // @grant        GM_registerMenuCommand
 // @grant        unsafeWindow
 // @namespace    https://greasyfork.org/users/1441951
-// @homepage     https://x.com/Azuki_0147
+// @homepage     https://github.com/livingfree2023/one-click-x-download
 // @downloadURL https://update.greasyfork.org/scripts/528890/XTwitter%20%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E4%B8%80%E6%8B%AC%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC%EF%BC%88iPhoneAndroid%20%E5%AF%BE%E5%BF%9C%29.user.js
 // @updateURL https://update.greasyfork.org/scripts/528890/XTwitter%20%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E4%B8%80%E6%8B%AC%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC%EF%BC%88iPhoneAndroid%20%E5%AF%BE%E5%BF%9C%29.meta.js
 // ==/UserScript==
