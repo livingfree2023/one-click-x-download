@@ -1,5 +1,7 @@
 # One-Click X/Twitter Media Downloader
 
+**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+
 A userscript that adds a one-click download button directly to posts on **X (`x.com`)** and **Twitter (`twitter.com`)** to save original-quality images, videos, and GIFs — with full support for desktop browsers, iPhone/iPad (Safari), and Android.
 
 > **Updated for current `x.com` (`v1.5.3`):** Rebuilt for X's modern web interface and media delivery pipeline so download buttons, multi-image carousels, 4K videos, GIFs, dark mode, bookmark history sync, and settings work reliably again.
